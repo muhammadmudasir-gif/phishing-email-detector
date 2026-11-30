@@ -1,0 +1,14 @@
+From: "PayPal Security" <support@paypa1-secure-login.top>
+Reply-To: helpdesk@mail-collector.xyz
+To: student@example.com
+Subject: URGENT: Your account will be closed
+Authentication-Results: mx.example.com; spf=fail; dkim=none; dmarc=fail
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<p>Dear Customer,</p>
+<p>We noticed unusual activity. Verify your account immediately or it will be suspended within 24 hours!</p>
+<p>Please log in and confirm your password and credit card:</p>
+<p><a href="http://192.168.4.20/paypal/login.php">https://www.paypal.com/verify</a></p>
+<p>Open the attached invoice.exe for details.</p>
+</body></html>
